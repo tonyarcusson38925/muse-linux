@@ -1,0 +1,16 @@
+# Extracted proprietary installers and build outputs
+extracted/
+musewindows/
+*.dmg
+*.Msixbundle
+*.msixbundle
+*.msix
+__pycache__/
+*.pyc
+*.pyo
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+*.log

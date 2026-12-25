@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Muse
+Comment=Meta Muse AI Assistant for Linux
+Exec=muse-linux %u
+Icon=com.meta.muse.linux
+Terminal=false
+Categories=Utility;
+MimeType=x-scheme-handler/hatch;x-scheme-handler/endo-window;
+StartupWMClass=com.meta.muse.linux
